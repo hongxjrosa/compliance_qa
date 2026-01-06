@@ -1,0 +1,47 @@
+Privacy Policy
+
+1. Introduction
+This Privacy Policy explains how we collect, use, store, and protect personal data
+when users access or use our services.
+
+2. Personal Data Collected
+We may collect the following types of personal data:
+- Name, email address, and contact information
+- Account identifiers and login information
+- Transaction records and usage logs
+- Device information and IP address
+
+3. Purpose of Data Processing
+Personal data is processed for the following purposes:
+- Providing and maintaining services
+- Identity verification and fraud prevention
+- Compliance with legal and regulatory requirements
+- Improving service quality and user experience
+
+4. Data Retention
+Personal data is retained only for as long as necessary to fulfill the purposes
+described in this policy or as required by applicable laws and regulations.
+Unless otherwise required, data will be retained for no longer than 5 years.
+
+5. Data Sharing
+We do not sell personal data.
+Personal data may be shared with:
+- Regulatory authorities when legally required
+- Authorized service providers under strict confidentiality obligations
+
+6. User Rights
+Users have the right to:
+- Access their personal data
+- Request correction of inaccurate data
+- Request deletion of personal data, subject to legal obligations
+
+7. Data Deletion Requests
+Users may submit a data deletion request by contacting our support team via email.
+Requests will be reviewed and processed within 30 days where legally permissible.
+
+8. Security Measures
+We implement appropriate technical and organizational measures to protect personal data
+against unauthorized access, loss, or misuse.
+
+9. Policy Updates
+This Privacy Policy may be updated periodically. Users will be notified of material changes.

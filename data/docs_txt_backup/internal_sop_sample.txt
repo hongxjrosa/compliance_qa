@@ -1,0 +1,35 @@
+Internal Operating Procedures (SOP)
+
+1. Purpose
+This SOP defines internal procedures for handling user data, system access,
+and compliance-related operations.
+
+2. Access Control
+- Only authorized personnel may access production systems
+- Access rights must follow the principle of least privilege
+- All access must be logged and periodically reviewed
+
+3. Data Handling
+- Personal and sensitive data must be encrypted at rest and in transit
+- Data exports require managerial approval
+- External data sharing must comply with privacy regulations
+
+4. Incident Management
+In the event of a security or data incident:
+- The incident must be reported to the compliance team within 24 hours
+- Impact assessment must be conducted immediately
+- Corrective actions must be documented and tracked
+
+5. Audit and Logging
+- System activities must be logged for audit purposes
+- Logs must be retained for at least 3 years
+- Audit records must be accessible for regulatory inspection
+
+6. Compliance Review
+- Regular compliance reviews must be conducted at least annually
+- Identified risks must be documented and mitigated
+- Training on compliance procedures is mandatory for all staff
+
+7. Enforcement
+Failure to comply with this SOP may result in disciplinary action
+according to internal policies.

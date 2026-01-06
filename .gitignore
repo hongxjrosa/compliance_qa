@@ -1,0 +1,5 @@
+.venv
+data/index/
+data/lc_index/
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+uvicorn 
+fastapi
+faiss-cpu
+langchain
+langchain-community
+langchain-text-splitters
+pydantic
+pypdf
+sentence-transformers
+torch
+rank-bm25
+numpy
+scikit-learn
